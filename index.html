@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="color-scheme" content="light dark" />
+    <meta
+      name="description"
+      content="Olivia Zhang's undergraduate courses in geography and data science, drawn as a subway map."
+    />
+    <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+    <!-- Applies the saved theme -->
+    <script>
+      try {
+        const theme = localStorage.getItem("theme");
+        if (theme === "light" || theme === "dark")
+          document.documentElement.dataset.theme = theme;
+      } catch {}
+    </script>
+    <title>Course Map | Olivia Zhang</title>
+  </head>
+  <body>
+    <div id="root"></div>
+    <noscript>The course map needs JavaScript to draw.</noscript>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
